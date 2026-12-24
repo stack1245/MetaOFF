@@ -28,20 +28,20 @@
 
 | 플랫폼 | 유형 | 파일명 |
 | --- | --- | --- |
-| Windows 10/11 (x64) | 데스크톱 앱 설치 파일 (Inno Setup 6) | `metaoff-<version>-windows-x86_64-setup.exe` |
-| Windows 10/11 (ARM64) | 데스크톱 앱 설치 파일 (Inno Setup 6) | `metaoff-<version>-windows-arm64-setup.exe` |
-| macOS Universal (Apple Silicon + Intel) | 데스크톱 앱 디스크 이미지 | `metaoff-<version>-macos-universal.dmg` |
-| Windows 10/11 (x64) | CLI | `metaoff-v<version>-windows-x86_64.zip` |
-| Windows 10/11 (ARM64) | CLI | `metaoff-v<version>-windows-arm64.zip` |
-| macOS Universal (Apple Silicon + Intel) | CLI | `metaoff-v<version>-macos-universal.tar.gz` |
-| Linux (x64) | CLI | `metaoff-v<version>-linux-x86_64.tar.gz` |
+| Windows 10/11 (x64) | 데스크톱 앱 설치 파일 (Inno Setup 6) | `metaoff-windows-x86_64-setup.exe` |
+| Windows 10/11 (ARM64) | 데스크톱 앱 설치 파일 (Inno Setup 6) | `metaoff-windows-arm64-setup.exe` |
+| macOS Universal (Apple Silicon + Intel) | 데스크톱 앱 디스크 이미지 | `metaoff-macos-universal.dmg` |
+| Windows 10/11 (x64) | CLI | `metaoff-windows-x86_64.zip` |
+| Windows 10/11 (ARM64) | CLI | `metaoff-windows-arm64.zip` |
+| macOS Universal (Apple Silicon + Intel) | CLI | `metaoff-macos-universal.tar.gz` |
+| Linux (x64) | CLI | `metaoff-linux-x86_64.tar.gz` |
 | 전체 | SHA-256 체크섬 | `SHA256SUMS.txt` |
 
 ### 무결성 확인
 
 ```powershell
 # Windows (PowerShell)
-Get-FileHash .\metaoff-<version>-windows-x86_64-setup.exe -Algorithm SHA256
+Get-FileHash .\metaoff-windows-x86_64-setup.exe -Algorithm SHA256
 ```
 
 ```bash
